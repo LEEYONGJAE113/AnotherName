@@ -1,0 +1,78 @@
+# ============================================================
+# Unity 프로젝트용 .gitignore (AnotherName / 이명)
+# 기준: github/gitignore 저장소의 Unity.gitignore + IDE 항목 추가
+# ============================================================
+
+# --- Unity가 자동 생성하는 폴더 (언제든 재생성 가능) ---
+# 앞의 / 는 "프로젝트 루트에 있는 것만"이라는 뜻
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store 툴 (선택)
+/[Aa]ssets/AssetStoreTools*
+
+# Unity가 생성하는 폴더 아이콘/스크립트 템플릿 캐시 등
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Gradle 캐시 (안드로이드 빌드 시)
+.gradle/
+
+# --- IDE / 에디터 ---
+# Visual Studio
+.vs/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# JetBrains Rider
+.idea/
+.idea_modules/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# --- 빌드 / 디버그 산출물 ---
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.apk
+*.aab
+*.unitypackage
+*.app
+sysinfo.txt
+mono_crash.*
+
+# Crashlytics 자동 생성 파일
+crashlytics-build.properties
+
+# Addressables 빌드 결과물 (사용 시)
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# --- OS 잡파일 ---
+.DS_Store
+Thumbs.db
+Desktop.ini
